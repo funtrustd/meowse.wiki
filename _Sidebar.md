@@ -12,7 +12,7 @@
 
 * **Version:** 𝓋𝟣.𝟣.𝟢
 * **Status:** 𝓈𝓅𝒶𝓇𝓀𝓁𝓎 & 𝓈𝓂𝑜𝑜𝓉𝒽 ✨
-* **License:** Proprietary
+* **License:** Opensource
 
 ---
 
