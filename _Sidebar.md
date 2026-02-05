@@ -10,7 +10,7 @@
 
 ### 🌸 **𝒶𝓅𝓅 𝒾𝓃𝒻𝑜**
 
-* **Version:** 𝓋𝟣.𝟢
+* **Version:** 𝓋𝟣.𝟣.𝟢
 * **Status:** 𝓈𝓅𝒶𝓇𝓀𝓁𝓎 & 𝓈𝓂𝑜𝑜𝓉𝒽 ✨
 * **License:** Proprietary
 
